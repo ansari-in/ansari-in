@@ -1,10 +1,8 @@
-# Hey, I'm Ansari Intesab
+# Hey 👋, I'm Ansari Intesab
 
 ### Full-Stack Web Developer
 
 I build **secure, practical and scalable web applications** with a focus on clean interfaces, backend systems, APIs, dashboards and automation.
-
-Currently exploring deeper into **API Security, full-stack architecture and developer tooling** while pursuing my MCA.
 
 <p align="center">
   <a href="https://intesab.me">
